@@ -3,6 +3,10 @@
 Before packaging a new release, make sure the package is prepared for a new release following [the release process guidelines](#).
 
 ## Package the Project
+Checkout the appropriate release tag:
+```
+git checkout tags/<tag_name>
+```
 
 Create a wheel by running:
 ```
