@@ -23,10 +23,13 @@ Append `-rc#`, where # indicates the current release candidate number starting a
 `CHANGELOG.md` should be updated with changes since the previous release. Use of [Github Changelog Generator](https://github.com/github-changelog-generator/github-changelog-generator) is recommended and example calls that should be used are below. Otherwise, manually generating the updates is acceptable.
 
 ## AIT Core
-`github_changelog_generator --since-tag 0.34.0 -t <your github api key> --future-release <version # for this release>`
+```
+> github_changelog_generator --since-tag 0.34.0 -t <your github api key> --future-release <version # for this release>
+```
 
 ## AIT GUI
-`github_changelog_generator --since-tag 0.21.0 -t <your github api key> --future-release <version # for this release>`
+```
+> github_changelog_generator --since-tag 0.21.0 -t <your github api key> --future-release <version # for this release>```
 
 Note, the `--since-tag` values are set to the above values to filter out changes made prior to the release to Github to ensure that issue numbers don't incorrectly link to unrelated tickets.
 
