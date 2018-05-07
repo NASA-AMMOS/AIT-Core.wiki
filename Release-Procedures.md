@@ -29,7 +29,8 @@ Append `-rc#`, where # indicates the current release candidate number starting a
 
 ## AIT GUI
 ```
-> github_changelog_generator --since-tag 0.21.0 -t <your github api key> --future-release <version # for this release>```
+> github_changelog_generator --since-tag 0.21.0 -t <your github api key> --future-release <version # for this release>
+```
 
 Note, the `--since-tag` values are set to the above values to filter out changes made prior to the release to Github to ensure that issue numbers don't incorrectly link to unrelated tickets.
 
