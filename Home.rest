@@ -30,8 +30,8 @@ This project exists thanks to the dedicated users, contributors, committers, and
 Contributing
 ------------
 
-For information on how to contribute please see the `AIT Contributors
-Guides <http://ait-core.readthedocs.io/en/latest/contribute.html>`__
+For information on how to contribute please see the `AIT Contributing
+Guide <https://github.com/NASA-AMMOS/AIT-Core/wiki/Contributing>`__
 
 --------------
 
