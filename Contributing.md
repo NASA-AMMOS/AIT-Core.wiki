@@ -18,17 +18,16 @@ If you're planning on contributing to the projects you'll want to make sure you 
 > pip install -e .[docs,tests]
 ```
 
-## DNS
-```
-> pip install -e .[docs,tests]
-```
-
 Install the Frontend dependencies with the below. You will need to have [npm](https://www.npmjs.com/) installed for frontend development.
 ```
 > cd ait/gui/static
 > npm install .
 ```
 
+## DSN
+```
+> pip install -e .[docs,tests]
+```
 
 # Project Workflow
 ## Issue Tracking
