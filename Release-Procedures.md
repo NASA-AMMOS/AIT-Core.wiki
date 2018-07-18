@@ -56,6 +56,18 @@ Tag the appropriate version and push to Github
 > git push --tags
 ```
 
+# Push to master
+
+Use the `git diff` command to ensure that the changes to be pushed are just the changes outlined above for the release.
+```
+> git checkout master
+> git diff --stat --cached origin/master
+```
+Then push to master.
+```
+> git push origin master
+```
+
 # Email Lists
 
 Email the lists regarding the release availability. If this is a release candidate notify the list of availability and propose a vote for release.
