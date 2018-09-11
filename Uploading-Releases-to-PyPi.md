@@ -62,7 +62,7 @@ twine upload --repository-url https://test.pypi.org/legacy/ dist/*
 ```
 Enter the username and password when prompted.
 
-Once the upload is complete, the package can be viewed at https://test.pypi.org/project/bliss-core/.
+Once the upload is complete, the package can be viewed at https://test.pypi.org/project/ait-core/.
 
 ### Upload to PyPi
 
