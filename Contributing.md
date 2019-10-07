@@ -99,7 +99,7 @@ If you need to update the auto-generated documentation you can run the
 following command to rebuild all of the **ait** package documentation:
 
 ```
-> sphinx-apidoc --separate --force --no-toc -o doc/source ait ait/test
+> sphinx-apidoc --separate --force --no-toc -o doc/source ait ait/core/server/test ait/core/test
 ```
 
 Please make sure to update the docs if changes in a ticket result in the
