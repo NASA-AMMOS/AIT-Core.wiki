@@ -1,6 +1,6 @@
 # Push a Release to PyPi
 
-Before packaging a new release, make sure the package is prepared for a new release following [the release process guidelines](#).
+Before packaging a new release, make sure the package is prepared for a new release following [the release process guidelines](https://github.com/NASA-AMMOS/AIT-Core/wiki/Release-Procedures).
 
 ## Package the Project
 Checkout the appropriate release tag:
