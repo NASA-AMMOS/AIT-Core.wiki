@@ -24,15 +24,15 @@ Append `-rc#`, where # indicates the current release candidate number starting a
 
 ## AIT Core
 ```
-> auto-changelog --output CHANGELOG.md --template keepachangelog --commit-limit false --tag-pattern "[^0].+" --latest-version 2.0.0
+> auto-changelog --output CHANGELOG.md --template keepachangelog --commit-limit false --starting-version 1.0.0 --latest-version 2.0.0 --append-git-log "--after 28-04-2018" 
 ```
 
 ## AIT GUI
 ```
-> auto-changelog --output CHANGELOG.md --template keepachangelog --commit-limit false --tag-pattern "[^0].+" --latest-version 2.0.0
+> auto-changelog --output CHANGELOG.md --template keepachangelog --commit-limit false --starting-version 1.0.0 --latest-version 2.0.0 --append-git-log "--after 28-04-2018" 
 ```
 
-Note, the `--tag-pattern` values are set to avoid any pre-1.0.0 releases since they were generally made prior to export to Github. The issue numbers on these commits won't link to related tickets. Always use the `--tag-pattern`s listed above!
+Note, the `--append-git-log` passes the text to `git log` during generation of the change log. This filters out any commits before 04/28/2018 when the last pre-1.0.0 release was tagged. This generally helps us avoid referencing ticket numbers prior to the code existing on Github. It might not avoid all problems but hopefully most users aren't interested in changelogs that old anyway.
 
 # Build Artifacts
 ## AIT GUI
