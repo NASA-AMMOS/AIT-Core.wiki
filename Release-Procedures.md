@@ -29,7 +29,7 @@ Append `-rc#`, where # indicates the current release candidate number starting a
 
 ## AIT GUI
 ```
-> github_changelog_generator --since-tag 0.21.0 -t <your github api key> --future-release <version # for this release>
+> auto-changelog --output CHANGELOG.md --template keepachangelog --commit-limit false --tag-pattern "[^0].+" --latest-version 2.0.0
 ```
 
 Note, the `--tag-pattern` values are set to avoid any pre-1.0.0 releases since they were generally made prior to export to Github. The issue numbers on these commits won't link to related tickets. Always use the `--tag-pattern`s listed above!
