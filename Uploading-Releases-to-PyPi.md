@@ -8,6 +8,11 @@ Checkout the appropriate release tag:
 git checkout tags/<tag_name>
 ```
 
+Make sure `wheel` is installed to create the Wheel archive package:
+```
+pip install wheel
+```
+
 Create a wheel by running:
 ```
 python setup.py bdist_wheel
