@@ -13,7 +13,7 @@ manage and protect the community surrounding the project. Most importantly, this
 
 With the exception of the Project Manager, all other roles may be filled by community members that have shown their commitment to the project through their contributions, and it is the PMC that extends these invitations. As all members of the PMC are also active members of the larger community, it is part of their responsibility to identify and support individuals whose work improves the project.
 
-The [PMC Team](https://github.com/orgs/NASA-AMMOS/teams/ait-project-management-committee/members) shows the current Project Management Committee members.
+The [PMC Team](https://github.com/NASA-AMMOS/AIT-Core/wiki/PMC-and-Committers) shows the current Project Management Committee members.
 
 ## Committers
 Committers are responsible for reviewing submitted code contributions to make certain that they meet all of the Code Review procedures established for the project. They accept pull requests and incorporate them into the main trunk. This role may be filled by more than one person, and is even a position that an individual from inside the community may be elevated to by the PMC. A member of the PMC must propose the new member, which is then approved by a majority of the PMC members. No-one has the ability to veto a vote.
