@@ -10,12 +10,12 @@ If you're planning on contributing to the projects you'll want to make sure you 
 
 ## Core
 ```
-> pip install -e .[docs,tests]
+> pip install -e ".[docs,tests]"
 ```
 
 ## GUI
 ```
-> pip install -e .[docs,tests]
+> pip install -e ".[docs,tests]"
 ```
 
 Install the Frontend dependencies with the below. You will need to have [npm](https://www.npmjs.com/) installed for frontend development.
@@ -26,7 +26,7 @@ Install the Frontend dependencies with the below. You will need to have [npm](ht
 
 ## DSN
 ```
-> pip install -e .[docs,tests]
+> pip install -e ".[docs,tests]"
 ```
 
 # Project Workflow
