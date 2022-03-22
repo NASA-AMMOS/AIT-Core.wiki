@@ -10,7 +10,7 @@ If you're planning on contributing to the projects you'll want to make sure you 
 
 ## Core
 ```
-> pip install -e ".[docs,tests]"
+> poetry install
 ```
 
 ## GUI
