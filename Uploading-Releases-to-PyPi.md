@@ -8,24 +8,15 @@ Checkout the appropriate release tag:
 git checkout tags/<tag_name>
 ```
 
-Make sure `wheel` is installed to create the Wheel archive package:
+Make sure `wheel` is installed and create a wheel by running:
 ```
-pip install wheel
-```
-
-Create a wheel by running:
-```
-python setup.py bdist_wheel
+poetry build
 ```
 The distribution file should appear in `dist/`
 
 ## Publish the Package to PyPi
 
-Now that the distribution file is built, the package can be published. Make sure `twine` is installed to upload the distribution:
-```
-pip install twine
-```
-Optionally, create a `~/.pypirc` to store repository and credential information:
+Now that the distribution file is built, the package can be published. Make sure `twine` is installed to upload the distribution. Optionally, create a `~/.pypirc` to store repository and credential information:
 
 ```
 [distutils]
