@@ -10,11 +10,11 @@ Append `-rc#`, where # indicates the current release candidate number starting a
 
 ## Version Number Change Locations
 ### AIT Core
-- `setup.py` - Core package version number
+- `pyproject.toml` - Core package version number
 - `doc/source/conf.py` - Documentation package version numbers
 
 ### AIT GUI
-- `setup.py` - GUI package version number. It's very likely that a GUI release will coincide with a Core release so be sure to increment both if necessary.
+- `pyproject.toml` - GUI package version number. It's very likely that a GUI release will coincide with a Core release so be sure to increment both if necessary.
 - `doc/source/conf.py` - Documentation package version numbers
 - `ait/gui/static/package.json` - GUI package version number
 
